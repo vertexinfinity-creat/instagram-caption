@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #faf9fc;
+  color: #191820;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: #e7e0ff;
+  color: #34227f;
+}
+
+.dot-grid {
+  background-image: radial-gradient(rgba(111, 87, 206, 0.19) 1px, transparent 1px);
+  background-size: 15px 15px;
+}
+
+.soft-orb {
+  background: radial-gradient(circle, rgba(226, 218, 255, 0.72) 0%, rgba(245, 242, 255, 0) 72%);
+}
